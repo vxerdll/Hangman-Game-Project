@@ -1,0 +1,8 @@
+name=input("Hello Whats your name ?")
+print(f"hello {name} and welcome to madlibs game!")
+adj=input("give me an adjective! ")
+noun1=input("give me a noun! ")
+noun2=input("give me an another noun! ")
+adj2=input("give me an adjective that end with -ing! ")
+verb=input("give me a verb! ")
+print(f"today {noun1} came to the ZOO he saw a {noun2}, {noun1} was {adj} and {verb} {noun2} with that {noun1} was {adj2}")
